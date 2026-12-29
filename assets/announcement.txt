@@ -1,0 +1,4 @@
+Welcome to LED Pinball! Pull the shooter, let the ball fly, and listen to the
+bells. Keep your fingers on the flippers, and do not tilt the table.
+
+Ball one!

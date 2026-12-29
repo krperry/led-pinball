@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Pinball help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Pinball help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#why-there-is-no-game-with-two-balls">Why there is no game with two balls</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Pinball by ear</a></li>
+</ul>
+</nav>
+<p>Pinball for blind and sighted players. The original game plays like Parker Brothers' Wildfire of 1979: a table with 48 small lights, where the ball jumps from light to light, with four flippers, three bumpers, a cave and a tilt. You can play it entirely by ear, and both kinds of player play the same game by the same rules.</p>
+<p>The extended games are three new tables where the ball really rolls and bounces.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-pinball/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none. Stereo headphones are best, but one ear or one speaker is enough.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>This plays like Parker Brothers' Wildfire of 1979. You have five balls. Hold Space and let go: the longer you hold it, the harder is the shot, and the farther to the left the ball falls into one of three lanes. All points are thousands.</p>
+<p>Left and Right Arrow are the flippers, two on each side. Press when the ball comes to one. An early press sends the ball high, and a late one low, or over to the other flipper.</p>
+<p>For blind players the ball ticks from light to light, high when it is high up. Two low beeps mean: press left now. One high beep means: press right now. Thin and quiet beeps are nudge points, where the button pushes the ball back or away from the exit lane.</p>
+<p>Three presses of one button in a second are a tilt. It costs the ball and its bonus.</p>
+<p>A lane brings 1 and lights the bumper below it for the whole game. Bumpers bring 1, or 3 when lit. The three knock-out targets and the kicker target bring 5 each. The kicker then saves balls from the exit lane. Behind the top arch gate the ball goes back to the lanes, and behind the free ball gate you shoot it again.</p>
+<p>The cave brings 1, or 10 when it is lit. The hole brings 1 for each second. After a ball you get 15 for three lit bumpers, 20 for all four targets, and 40 for the lit cave.</p>
+<p>Before a shot, 1, 2 and 3 choose the speed.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left Arrow, A or Z</th><td>Left flippers, or a nudge</td></tr>
+<tr><th scope="row">Right Arrow, D or Slash</th><td>Right flippers, or a nudge</td></tr>
+<tr><th scope="row">Space, Enter or Down Arrow</th><td>The shooter: hold it and let go</td></tr>
+<tr><th scope="row">P</th><td>Stop the ball and hear the table, and go on</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">T</th><td>What is lit</td></tr>
+<tr><th scope="row">W</th><td>Where the ball is</td></tr>
+<tr><th scope="row">1, 2 or 3</th><td>The speed, before a shot</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is original or extended.</p>
+<h3 id="the-original-game">The original game</h3>
+<p>Options:</p>
+<ul><li><strong>Players:</strong> 1; 2; 3; 4. At first 1. In the original: one to four, who take turns.</li>
+<li><strong>Speed of the ball:</strong> 1; 2; 3. At first 2. In the original: 1, 2 or 3. The keys 1, 2 and 3 change it before a shot.</li>
+<li><strong>Shooter:</strong> hold the key; press twice. At first hold the key. Hold the key and let go, as on the handheld, or press it twice.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>Comet:</strong> a new table with three bumpers, four stars and three lanes</li>
+<li><strong>Harbor:</strong> a new table with a lighthouse, two buoys and four ships</li>
+<li><strong>Crystal:</strong> a new table with crystals, rocks, a cavern and two tunnels</li>
+<li><strong>Two minutes:</strong> on the Comet table, with as many balls as you need</li></ul>
+<p>Options:</p>
+<ul><li><strong>Ball speed:</strong> slow; regular; fast. At first regular. On the new tables.</li>
+<li><strong>Walls:</strong> soft; regular; lively. At first regular. On the new tables: how much the ball bounces. Only regular walls and three balls count for the high scores.</li>
+<li><strong>Flippers:</strong> one tap; up while held. At first one tap. On the new tables: one tap, or up as long as you hold the key.</li>
+<li><strong>Balls in a game:</strong> 3; 5. At first 3. On the new tables.</li>
+<li><strong>Shooter:</strong> hold the key; press twice. At first hold the key. Hold the key and let go, as on the handheld, or press it twice.</li>
+<li><strong>Practice:</strong> Flipper practice.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<p>On these tables the ball rolls and bounces. Hold Space and let go to shoot: four rising tones tell the power. You have three balls, or five.</p>
+<p>Left and Right Arrow are the flippers. Two low beeps mean that the ball can be hit with the left one, and one high beep means the right one. An early press sends the ball up on the same side, and a late one across the table.</p>
+<p>The ball ticks all the time. The ticks are high when it is high up, and come faster when it is near the flippers. You also hear from which side they come.</p>
+<p>Bumpers throw the ball away. Targets go dark when they are hit, and all of them together bring a bonus and light up again. Lanes bring points when the ball rolls through.</p>
+<p>Comet has three bumpers, four stars at the sides and three lanes. Harbor has a big lighthouse, two buoys and four ships at the top. Crystal has three crystals, three rocks, a cavern and two tunnels.</p>
+<p>In the time game you have two minutes and as many balls as you need. In the practice slow balls fall on the flippers, and you hear if you pressed early or late.</p>
+<p>P stops the ball at any time and tells the table. P again counts you in and goes on.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left Arrow, A or Z</th><td>Left flippers, or a nudge</td></tr>
+<tr><th scope="row">Right Arrow, D or Slash</th><td>Right flippers, or a nudge</td></tr>
+<tr><th scope="row">Space, Enter or Down Arrow</th><td>The shooter: hold it and let go</td></tr>
+<tr><th scope="row">P</th><td>Stop the ball and hear the table, and go on</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">T</th><td>What is lit</td></tr>
+<tr><th scope="row">W</th><td>Where the ball is</td></tr></tbody></table>
+<h2 id="why-there-is-no-game-with-two-balls">Why there is no game with two balls</h2>
+<p>Two balls at once cannot be followed fairly by ear. So there is only one ball on all tables.</p>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options, when Game type is extended.</p>
+<ul><li><strong>Flipper practice:</strong> ten slow balls that fall on the flippers</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Pinball</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game, and three ticks count you in when you go on.</p>
+<h2 id="by-ear">Playing LED Pinball by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play. Hold Space: a tone rises in four steps. Let go to shoot. A soft shot falls into the right lane, a hard one into the left lane.</li>
+<li>The ball ticks from place to place. High ticks are at the top of the table and low ones at the bottom, and you hear the side it is on.</li>
+<li>Two low beeps: press Left Arrow now. One high beep: press Right Arrow now. This also works with one ear.</li>
+<li>An early press sends the ball high up. A late one sends it low or over to the other flipper.</li>
+<li>Thin and quiet beeps are nudges. You may leave them out. Do not press too often: three presses of one side in a second are a tilt.</li>
+<li>P stops the ball, tells where it is and what is lit, and P again counts you in.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<p>F</p>
+<p>l</p>
+<p>i</p>
+<p>p</p>
+<p>p</p>
+<p>e</p>
+<p>r</p>
+<p>p</p>
+<p>r</p>
+<p>a</p>
+<p>c</p>
+<p>t</p>
+<p>i</p>
+<p>c</p>
+<p>e</p>
+<p>l</p>
+<p>e</p>
+<p>t</p>
+<p>s</p>
+<p>s</p>
+<p>l</p>
+<p>o</p>
+<p>w</p>
+<p>b</p>
+<p>a</p>
+<p>l</p>
+<p>l</p>
+<p>s</p>
+<p>f</p>
+<p>a</p>
+<p>l</p>
+<p>l</p>
+<p>o</p>
+<p>n</p>
+<p>t</p>
+<p>h</p>
+<p>e</p>
+<p>f</p>
+<p>l</p>
+<p>i</p>
+<p>p</p>
+<p>p</p>
+<p>e</p>
+<p>r</p>
+<p>s</p>
+<p>a</p>
+<p>n</p>
+<p>d</p>
+<p>t</p>
+<p>e</p>
+<p>l</p>
+<p>l</p>
+<p>s</p>
+<p>y</p>
+<p>o</p>
+<p>u</p>
+<p>w</p>
+<p>h</p>
+<p>e</p>
+<p>t</p>
+<p>h</p>
+<p>e</p>
+<p>r</p>
+<p>y</p>
+<p>o</p>
+<p>u</p>
+<p>w</p>
+<p>e</p>
+<p>r</p>
+<p>e</p>
+<p>e</p>
+<p>a</p>
+<p>r</p>
+<p>l</p>
+<p>y</p>
+<p>o</p>
+<p>r</p>
+<p>l</p>
+<p>a</p>
+<p>t</p>
+<p>e</p>
+<p>.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">The ball moves</th><td>Ticks, higher when it is higher up, from its side</td></tr>
+<tr><th scope="row">Press left now</th><td>Two low beeps from the left</td></tr>
+<tr><th scope="row">Press right now</th><td>One high beep from the right</td></tr>
+<tr><th scope="row">A nudge</th><td>The same beeps, thin and quiet</td></tr>
+<tr><th scope="row">The shooter</th><td>A tone in four steps up, and a slide when you let go</td></tr>
+<tr><th scope="row">A flipper</th><td>A clunk</td></tr>
+<tr><th scope="row">Bumpers</th><td>Three bells of different height, twice if the bumper is lit</td></tr>
+<tr><th scope="row">A lane</th><td>Two quick beeps</td></tr>
+<tr><th scope="row">A target</th><td>A knock and two rising beeps</td></tr>
+<tr><th scope="row">The spring gate</th><td>A quick rattle</td></tr>
+<tr><th scope="row">The hole holds the ball</th><td>Two beeps each second</td></tr>
+<tr><th scope="row">The cave</th><td>A slide down and up, or five slides up when it is lit</td></tr>
+<tr><th scope="row">A free ball</th><td>Six quick notes</td></tr>
+<tr><th scope="row">Tilt</th><td>Four rough notes</td></tr>
+<tr><th scope="row">The ball is lost</th><td>A long slide down</td></tr>
+<tr><th scope="row">Bonus</th><td>Six rising notes</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Nothing depends on a side, so mono and stereo tell you the same.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. No key ever has to be held down except where the original asks for it, and an option replaces that. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-pinball/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>
