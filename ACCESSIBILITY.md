@@ -16,7 +16,7 @@ other, and playing by ear is not an easier game.
    the other flipper.
 5. Thin and quiet beeps are nudges. You may leave them out. Do not press too
    often: three presses of one side in a second are a tilt.
-6. P stops the ball, tells where it is and what is lit, and P again counts you
+6. F stops the ball, tells where it is and what is lit, and F again counts you
    in.
 
 F1 tells you what to do at any time.
@@ -63,8 +63,8 @@ with a Monarch or any other device.
 
 The game speaks through JAWS, NVDA or another running screen reader, or else
 Windows speech. Settings, then Announcements, has full, short and off. Off
-keeps what you must act on. Backspace says the last message again, and R tells
-what happened before it.
+keeps what you must act on. Backspace or Grave, the key above Tab, says the
+last message again, and R tells what happened before it.
 
 ## If something is wrong
 

@@ -67,7 +67,7 @@ Before a shot, 1, 2 and 3 choose the speed.
 | Left Arrow, A or Z | Left flippers, or a nudge |
 | Right Arrow, D or Slash | Right flippers, or a nudge |
 | Space, Enter or Down Arrow | The shooter: hold it and let go |
-| P | Stop the ball and hear the table, and go on |
+| F | Stop the ball and hear the table, and go on |
 | S | Score |
 | T | What is lit |
 | W | Where the ball is |
@@ -78,7 +78,7 @@ These keys work in every game:
 | Key | What it does |
 |---|---|
 | R | What happened last |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the game and open the game menu |
 
@@ -147,15 +147,15 @@ In the time game you have two minutes and as many balls as you need. In the
 practice slow balls fall on the flippers, and you hear if you pressed early or
 late.
 
-P stops the ball at any time and tells the table. P again counts you in and
-goes on.
+F, for freeze, stops the ball at any time and tells the table. F again counts
+you in and goes on.
 
 | Key | What it does |
 |---|---|
 | Left Arrow, A or Z | Left flippers, or a nudge |
 | Right Arrow, D or Slash | Right flippers, or a nudge |
 | Space, Enter or Down Arrow | The shooter: hold it and let go |
-| P | Stop the ball and hear the table, and go on |
+| F | Stop the ball and hear the table, and go on |
 | S | Score |
 | T | What is lit |
 | W | Where the ball is |

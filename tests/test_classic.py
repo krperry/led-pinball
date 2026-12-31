@@ -280,15 +280,16 @@ def test_speeds_players_and_words(app):
     app.draw()
 
 
-def test_stop_tells_the_table_and_counts_in(app):
+@pytest.mark.parametrize("stop", [pygame.K_f, pygame.K_p])
+def test_stop_tells_the_table_and_counts_in(app, stop):
     app.start_play("The original game", 2)
     shoot(app)
     run_for(app, 0.5)
-    app.key(pygame.K_p)
+    app.key(stop)
     ticks = app.game.ticks
     run_for(app, 1)
     assert app.game.ticks == ticks and "Targets to hit" in app.spoken[-1]
-    app.key(pygame.K_p)
+    app.key(stop)
     run_for(app, 1.1)
     assert app.game.ticks == ticks and heard(app, "count_in")
     run_for(app, 0.5)
