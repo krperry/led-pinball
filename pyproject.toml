@@ -1,6 +1,6 @@
 [project]
 name = "led-pinball"
-version = "1.0.0"
+version = "1.1.0"
 description = "Pinball with a ball of light like a handheld of 1979, and three new tables, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
